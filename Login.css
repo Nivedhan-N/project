@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(140, 163, 163);
+    margin: 200px;
+    border-style: solid;
+    border-color: rgb(32, 24, 24);
+    border-width: 5x;
+    border-radius:  10px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+.login{
+    margin-top: 20px;
+}
+.register{
+    margin-top: 20px;
+}
+button{
+    background-color: rgb(142, 65, 230);
+    color: aliceblue;
+}
